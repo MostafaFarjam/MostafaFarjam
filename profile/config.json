@@ -1,0 +1,35 @@
+{
+  "username": "MostafaFarjam",
+  "name": "MOSTAFA",
+  "role": "Cyber security enthusiast & Python developer",
+  "tagline": "Building tools, and learning by creating.",
+  "location": "Iran",
+  "about": [
+    { "msg": "feat: building tools and automation", "date": "now" },
+    { "msg": "learn: ethical hacking, one project at a time", "date": "this year" },
+    { "msg": "ship: Glitch_Cam, real-time webcam glitch effects", "date": "{repo:Glitch_Cam}" },
+    { "msg": "init: first commit on GitHub", "date": "{joined}" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "Glitch_Cam",
+      "url": "https://github.com/MostafaFarjam/Glitch_Cam",
+      "description": "Real-time, face-locked glitch effects for your webcam, processed entirely in the browser.",
+      "language": "TypeScript",
+      "tags": ["webcam", "glitch", "browser"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "sub": "@MostafaFarjam", "url": "https://github.com/MostafaFarjam", "icon": "github" }
+  ]
+}
